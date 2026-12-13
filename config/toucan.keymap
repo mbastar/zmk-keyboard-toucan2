@@ -23,7 +23,7 @@
  *     briefly after typing (except A, which has no idle guard since 2026-09-10).
  *     This is the real cost of cross-hand HRMs on a trackpad board.
  *
- * HRM TUNING LOG: internal-systems/infrastructure/keyboards/toucan2/hrm-tuning.md
+ * HRM TUNING LOG: knowledge/wiki/topics/toucan2-hrm-tuning.md
  *   in the vault — the verified hold-tap model, the tests, and what is deferred.
  */
 
