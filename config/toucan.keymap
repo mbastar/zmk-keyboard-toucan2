@@ -254,10 +254,12 @@
             layers = <DEF>;
         }; /* Q + Z */
         dictation {
-            bindings = <&kp F13>;
+            bindings = <&kp LC(LA(F13))>;
             key-positions = <32 33>;
             layers = <DEF>;
-        }; /* , + . -> F13 (Raycast dictation). Deliberately not right-GUI:
+        }; /* , + . -> Ctrl+Opt+F13 (Superwhisper dictation). macOS 27 stopped
+              firing global hotkeys on a bare F13, so it carries modifiers.
+              Deliberately not right-GUI:
               VoiceInk listens for a bare right-GUI tap, so every cross-hand Cmd
               from the `'` home-row mod flashed the dictation window. */
         lpar {
